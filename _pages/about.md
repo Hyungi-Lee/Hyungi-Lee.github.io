@@ -16,6 +16,10 @@ To this end, I study Bayesian deep learning, stochastic processes, neural proces
 
 I am particularly interested in bridging the mathematical foundations of statistical inference with modern deep learning to develop adaptive, reliable, and computationally efficient AI systems.
 
+## Research Overview
+
+![Research Overview](assets/images/research_overview.svg)
+
 ## Research Interests
 
 My research aims to develop the mathematical and algorithmic foundations of **reliable and adaptive artificial intelligence**, with a particular focus on the following research directions:
@@ -27,13 +31,3 @@ My research aims to develop the mathematical and algorithmic foundations of **re
 - **Generative Modeling:** Diffusion models, flow-based models, stochastic differential equations, and distributional generative modeling.
 
 - **Reliable Foundation Models:** Uncertainty quantification and calibration, reasoning faithfulness, predictive belief dynamics, test-time adaptation, and efficient inference in large language and multimodal models.
-
-## Research Overview
-
-![Research Overview](assets/images/research_overview.svg)
-
-<p align="center">
-  <img src="/assets/images/research_overview.svg"
-       width="100%"
-       alt="Research Overview">
-</p>
