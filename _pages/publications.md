@@ -7,19 +7,24 @@ author_profile: true
 
 
 ## Conferences
+- Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting\\
+Joonhyeong Park, Giung Nam, **Hyungi Lee**, Kyunghyun Cho, Byoungwoo Park\*, Juho Lee\*\\
+\* Equal Corresponding\\
+ICLR2027
+
 - Improving Neural Processes in the Low-Data Regime via Context-Subset Training and Self-Distillation\\
 **Hyungi Lee**, Jangho Kim\\
-NeurIPS2026 (To Appear)
+NeurIPS2026
 
 - PriSM: Prior-guided Shared-basis Mixture Personalization for LLMs under Sparse User Histories\\
 Hae Eun Lee, **Hyungi Lee**\*, Jangho Kim\*\\
 \* Equal Corresponding\\
-NeurIPS2026 (To Appear)
+NeurIPS2026
 
 - SAVE: Sparsity-Aware Influence Estimation for Vocabulary-Expanded LLMs\\
 Seungyoo Lee, Giung Nam, Seanie Lee, **Hyungi Lee**\*, Juho Lee\*\\
 \* Equal Corresponding\\
-NeurIPS2026 (To Appear)
+NeurIPS2026
 
 - Confidence is Not Universal: Task-Dependent Calibration and Emergent Behavior in LLMs\\
 Chaeyun Jang, Moonseok Choi, Yegon Kim, Seungyoo Lee, Juho Lee\*, **Hyungi Lee**\*\\
